@@ -1,4 +1,4 @@
-# Welcome to the Hackathon wiki!
+# Bienvenido a la wiki de la Hackathon!
 
 
 <b style="font-weight:normal;" id="docs-internal-guid-a4d306cf-7fff-4ef5-8c0a-d9a24a9e3328"><div dir="ltr" style="margin-left:0pt;" align="left">
