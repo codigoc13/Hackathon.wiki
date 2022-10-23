@@ -8,3 +8,7 @@ Criterios técnicos | **1.** Deben desplegar un frontend, accesible desde una ur
 Recomendaciones | **1.** Ten todo tu entorno de desarrollo listo **2.** Ponte de acuerdo con tus compañeros en la idea a trabajar y trabajen juntos en la solución **3.** No limites tu creatividad! :stuck_out_tongue_winking_eye: :bulb:
 
 ## Entregables
+
+### 1.
+### 2.
+### 3.
