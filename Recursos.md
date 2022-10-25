@@ -20,3 +20,4 @@ Bienvenid@ a tu biblioteca de recursos, acá encontrarás desde fuentes hasta AP
 * [Generador paleta de colores](https://coolors.co/)
 * [Generador paleta de colores Adobe](https://color.adobe.com/es/create/color-wheel)
 * [Biblioteca de imágenes](https://pixabay.com/es/)
+* [Configurando tu primera aplicación React](https://developer.mozilla.org/es/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/React_getting_started#configurando_tu_primera_aplicaci%C3%B3n_react)
