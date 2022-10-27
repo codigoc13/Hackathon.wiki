@@ -8,7 +8,7 @@ Objetivo | Ejecutar la primera jornada de diseño y desarrollo de la escuela de 
 Modalidad | Presencial
 Fecha | Domingo 20 de noviembre del 2022
 Duración | 8 horas (8:00 a.m. — 5:00 p.m.) / 1 hr. Almuerzo
-Lugar | XX
+Lugar | Sede principal UdeA Medellín
 Tema(s) | Habilidades blandas, habilidades de desarrollo de software, cápsulas de información 
 
 </div></b>
