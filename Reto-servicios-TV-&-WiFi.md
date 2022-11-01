@@ -17,3 +17,5 @@ Recomendaciones | **1.** Ten todo tu entorno de desarrollo listo **2.** Ponte de
 
 ### 2. Desarrollo funcional de al menos 2 de los requerimientos (Pantallas -front-, servicios/endpoints -back-)
 ### 3. Desarrollo final y funcional de la totalidad de los requerimientos, desplegados y accesibles desde una url publica.
+
+## Lista de requerimientos
