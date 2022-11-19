@@ -1,4 +1,4 @@
-## Bienvenid@
+**Bienvenid@**
 
 Objetivo | Automatizar los pagos y PQRS del servicio de parabólica e internet local
 -- | --
@@ -9,15 +9,15 @@ Recomendaciones | **1.** Ten todo tu entorno de desarrollo listo **2.** Ponte de
 
 
 ## Entregables
+1. Presentar al monitor de equipo, la planeación y estrategia de solución del reto, esto incluye (75 minutos): 
+> * Seleccionar reto
+> * Mock-ups
+> * Diagrama MER
+> * Distribución de responsabilidades entre los participantes del equipo
 
-### 1. Presentar al monitor de equipo, la planeación y estrategia de solución del reto, esto incluye (75 minutos): 
-* Seleccionar reto
-* Mock-ups
-* Diagrama MER
-* Distribución de responsabilidades entre los participantes del equipo
+2. Desarrollo funcional de al menos 2 de los requerimientos (Pantallas -front-, servicios/endpoints -back-)
 
-### 2. Desarrollo funcional de al menos 2 de los requerimientos (Pantallas -front-, servicios/endpoints -back-)
-### 3. Desarrollo final y funcional de la totalidad de los requerimientos, desplegados y accesibles desde una url publica.
+3. Desarrollo final y funcional de la totalidad de los requerimientos, desplegados y accesibles desde una url publica.
 
 ## Lista de requerimientos
 
