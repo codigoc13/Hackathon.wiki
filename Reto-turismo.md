@@ -1,4 +1,4 @@
-## Bienvenid@
+**Bienvenid@**
 
 Objetivo | Incentivar el turismo en la comuna 13
 -- | --
