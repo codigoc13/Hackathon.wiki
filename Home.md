@@ -22,12 +22,12 @@ Charla 1: ¿Cómo preparo mi pitch final) | 8:40 a.m | 9:00 a.m. | Andres Quinte
 Confirmación de reto a trabajar por parte de los equipos | 9:00 a.m. | 9:10 a.m. | Sergio y Steven
 Charla 2: ¿Cómo entregar y leer documentación de servicios (EndPoints) realizada en Postman? (Sergio) | 9:10 a.m | 09:25 a.m | Sergio Manrique
 Refrigerio 1 | 09:25 a.m. | 9:45 a.m | Maria y Santiago
-Ronda 1: Diseño y planeación (1.5 hrs.) | 09:45 a.m. | 10:50 a.m. | Sergio y Steven
+Ronda 1: Diseño y planeación (1hr.) | 09:45 a.m. | 10:50 a.m. | Sergio y Steven
 Presentación resultados ronda 1 a mentor | 10:50 a.m. | 11:00 a.m. | Mentores
 Ronda 2: Desarrollo funcional release 1 (2 hrs.): | 11:00 a.m | 1:00 p.m. | Sergio y Steven
 Presentación resultados ronda 2 a mentor | 1:00 p.m. | 1:10 p.m. | Mentores
 Almuerzo | 1:10 m. | 2:10 p.m. | Maria y Santiago
-Ronda 3: Desarrollo funcional release 2 y deploy (2 hrs.) | 2:10 p.m. | 3:45 p.m | Sergio y Steven
+Ronda 3: Desarrollo funcional release 2 y deploy (1.5 hrs.) | 2:10 p.m. | 3:45 p.m | Sergio y Steven
 Presentación resultados ronda 3 a mentor | 3:45 p.m. | 3:55 p.m. | Mentores
 Ceremonia de cierre y presentación de resultados (Toma de refrigerio) | 3:55 p.m | 5:00 p.m | Sergio y Steven
 
