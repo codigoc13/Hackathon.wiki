@@ -34,20 +34,21 @@ El servicio tiene: Referente de pago, fecha de corte, fecha de pago sin mora y f
 
 ### Requerimientos Front
 
-Pantalla 1
-Formulario de creación de cliente (User Admin).
+* Pantalla 1
 
-Pantalla 2
+> Formulario de creación de cliente (User Admin).
 
-Visualización de usuarios existentes en BD (User Admin).
+* Pantalla 2
 
-Pantalla 3
+> Visualización de usuarios existentes en BD (User Admin).
 
-Formulario para crear un servicio asociado a un cliente (User Admin)
+* Pantalla 3
 
-Pantalla 4
+> Formulario para crear un servicio asociado a un cliente (User Admin)
 
-Visualización de servicios existentes en BD (User Admin).
+* Pantalla 4
+
+> Visualización de servicios existentes en BD (User Admin).
 
 ### Requerimientos Back
 
